@@ -28,7 +28,7 @@ http://api.bilibili.com/x/v2/reply?jsonp=jsonp&pn=1&type=1&oid=AV号
 
 ## 视频评论
 
-http://space.bilibili.com/ajax/member/getSubmitVideos?mid=UUID&;pagesize=单页显示数&page=页数
+http://space.bilibili.com/ajax/member/getSubmitVideos?mid=UUID&pagesize=单页显示数&page=页数
 
 ## UP主视频列表(分页)
 
